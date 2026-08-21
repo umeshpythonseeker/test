@@ -1,0 +1,41 @@
+# System files
+NTUSER.DAT*
+ntuser.dat*
+*.lnk
+Thumbs.db
+.DS_Store
+
+# Windows
+AppData/
+Desktop/
+Downloads/
+Favorites/
+Music/
+Videos/
+Searches/
+"Saved Games"/
+Contacts/
+Links/
+
+# Application Data (hidden)
+"Local Settings"/
+"Application Data"/
+
+# Python
+.python_history
+__pycache__/
+*.pyc
+*.pyo
+
+# OneDrive
+"OneDrive - ATOS"/
+OneDrive/
+
+# IDE
+.vscode/
+.vscode-shared/
+
+# Docker & Config
+.docker/
+.config/
+.cisco/
